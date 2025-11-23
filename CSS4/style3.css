@@ -1,0 +1,9 @@
+div{
+    height: 200px;
+    width:400px;
+    background-color:rgb(245, 179, 179) ;
+    text-align: center;
+    margin: 10px auto;
+    background-image: url("img.jpg");
+    background-size:contain ;
+}
